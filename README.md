@@ -1,5 +1,7 @@
 # R-CodingStandard
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/r-codingstandard/).
+
 [![Travis CI logo](TravisCI.png)](https://travis-ci.org)
 
 [![Build Status](https://travis-ci.org/richelbilderbeek/R-CodingStandard.svg?branch=master)](https://travis-ci.org/richelbilderbeek/R-CodingStandard)
