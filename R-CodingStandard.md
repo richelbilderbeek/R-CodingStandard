@@ -13,7 +13,7 @@ A coding standard for R that combines:
  * Hadley Wickham's R style Guide: `http://r-pkgs.had.co.nz/style.html`
  * The GNU coding standards, by Free Software Foundation, Inc., http://www.gnu.org/prep/standards
  * The C++ Core Guidelines, https://github.com/isocpp/CppCoreGuidelines
- * The document 'Writing R functions' by Cosma Shalizi, [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf)
+ * Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions'
 
 This coding standard does not say what to do. It does inventorise what other references tell what to do. The reader is free to weigh these references after his/her taste.
 
@@ -108,8 +108,8 @@ Do not copy and paste [1,2]:
 ### References
 
  * [1] Martin Maechler, Keynote Speech at useR!, 2014, 'Good Practices in R Programming', [YouTube](https://www.youtube.com/watch?v=ytbX-T1A8wE), `Rule 5: Do not copy and paste`
- * [2] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.6: `Avoid writing the same thing twice`
- * [3] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.5: `Break your code into many short, meaningful functions`
+ * [2] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Avoid writing the same thing twice`
+ * [3] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Break your code into many short, meaningful functions`
 
 
 ## G.6: Maintain R code in Packages [1,2]
@@ -151,7 +151,7 @@ For example, use GitHub.
 
 ### References
 
- * [1] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.4: `Start from the beginning and break it down`
+ * [1] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Start from the beginning and break it down`
  * [2] Michael J. Crawley, 'The R Book' (2nd Edition), 2013, Chapter 2.17: Programming tips: `Build up the program from small, independently tested functions`
 
 
@@ -961,7 +961,7 @@ Good variable names are:
 ### References
 
  * [1] 'R packages' by Hadley Wickham, O'Reilly Media, Inc., 2015, Chapter 3, paragraph 'Object names': `Strive for names that are concise and meaningful (this is not easy!)`
- * [2] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.7: `Use meaningful names`
+ * [2] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Use meaningful names`
  * [3] Michael J. Crawley, 'The R Book' (2nd Edition), 2013, Chapter 2.17: Programming tips: `Use variable names and function names that are self-explanatory`
 
 
@@ -1160,7 +1160,7 @@ Good function names are:
 
 ### References
 
- * [1] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.7: `Use meaningful names`
+ * [1] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Use meaningful names`
  * [2] Michael J. Crawley, 'The R Book' (2nd Edition), 2013, Chapter 2.17: Programming tips: `Use variable names and function names that are self-explanatory`
 
 
@@ -1171,7 +1171,7 @@ Break your code into many short, meaningful functions [1].
 
 ### References
 
- * [1] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.5: `Break your code into many short, meaningful functions`
+ * [1] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Break your code into many short, meaningful functions`
 
 
 
@@ -1322,7 +1322,7 @@ Avoid iteration [1], although for-loops are not necessarily bad [2]
 
 ### References
 
- * [1] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.10: `Avoid iteration`
+ * [1] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Avoiding Iteration`
  * [2] 'Rchaeology: Idioms of R Programming' by Paul E. Johnson, January 28, 2015, `5 Do this, not that [...] One can write an lapply statement in one line, while a for loop can take 3 lines. The code is shorter, but won't necessarily run more quickly`
 
 
@@ -1522,7 +1522,7 @@ Do use comments copiously [1-5], about every 10 lines [3].
  * [1] Google's R Style Guide: `Comment your code`
  * [2] 'R packages' by Hadley Wickham, O'Reilly Media, Inc., 2015, Chapter 3, paragraph 'Commenting guidelines': `Comment your code`
  * [3] Martin Maechler, Keynote Speech at useR!, 2014, 'Good Practices in R Programming', [YouTube](https://www.youtube.com/watch?v=ytbX-T1A8wE), `Rule 2: Keep R source well-readable and maintainable`
- * [4] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.2: `Comment your code`
+ * [4] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Comment your code`
  * [5] Michael J. Crawley, 'The R Book' (2nd Edition), 2013, Chapter 2.17: Programming tips: `Put plenty of comments in the code, using # for documentation`
 
 
@@ -1705,7 +1705,7 @@ Or, from [3]:
 
  * [1] Martin Maechler, Keynote Speech at useR!, 2014, 'Good Practices in R Programming', [YouTube](https://www.youtube.com/watch?v=ytbX-T1A8wE), `Rule 7: Test your code`
  * [2] Michael J. Crawley, 'The R Book' (2nd Edition), 2013, Chapter 2.17: Programming tips: `Test each line as you go along, to make sure it does what you want it to do`
- * [3] Cosma Shalizi, 'Writing R functions', [PDF](http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf), section 7.8: `Check whether your program works`
+ * [3] Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions', section `Check whether your program works`
 
 
 ## TE.1: Prefer to put unit tests in seperate files [1]

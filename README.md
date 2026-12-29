@@ -19,4 +19,4 @@
  * Hadley Wickham's R style Guide: `http://r-pkgs.had.co.nz/style.html`
  * The GNU coding standards, by Free Software Foundation, Inc., http://www.gnu.org/prep/standards
  * The C++ Core Guidelines, https://github.com/isocpp/CppCoreGuidelines
- * The document 'Writing R functions' by Cosma Shalizi, http://www.stat.cmu.edu/~cshalizi/402/programming/writing-functions.pdf
+ * Cosma Rohilla Shalizi, 'Advanced Data Analysis from an Elementary Point of View', in preparation, [website](http://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/), appendix 'Writing R Functions'
